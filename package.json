@@ -1,0 +1,24 @@
+{
+  "name": "apijs",
+  "version": "1.0.0",
+  "description": "Api Rest Jaca Script",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "hernanhuerta1995@gmail.com"
+  },
+  "author": "HHB",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "connect-multiparty": "^2.2.0",
+    "express": "^5.1.0",
+    "mongose": "^0.0.2-security"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
